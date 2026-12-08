@@ -1,0 +1,11 @@
+{
+  "cycle": "simple",
+  "params": {
+    "boiler_pressure_MPa": 10.0,
+    "superheat_temp_C": 600.0,
+    "condenser_pressure_kPa": 5.0,
+    "turbine_efficiency": 0.9,
+    "pump_efficiency": 0.9,
+    "power_target_MW": 250.0
+  }
+}

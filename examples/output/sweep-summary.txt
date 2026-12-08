@@ -1,0 +1,12 @@
+As boiler_pressure_MPa rises across the sweep, thermal_efficiency increases monotonically (0.3096 -> 0.3759).
+As boiler_pressure_MPa rises across the sweep, w_net_kJ_per_kg increases monotonically (935.2 -> 1076).
+As boiler_pressure_MPa rises across the sweep, turbine_exit_quality decreases monotonically (0.8789 -> 0.7527).
+As superheat_temp_C rises across the sweep, thermal_efficiency increases monotonically (0.3283 -> 0.3718).
+As superheat_temp_C rises across the sweep, w_net_kJ_per_kg increases monotonically (896.9 -> 1281).
+As superheat_temp_C rises across the sweep, turbine_exit_quality increases monotonically (0.7734 -> 0.9122).
+As condenser_pressure_kPa rises across the sweep, thermal_efficiency decreases monotonically (0.373 -> 0.2984).
+As condenser_pressure_kPa rises across the sweep, w_net_kJ_per_kg decreases monotonically (1146 -> 856.4).
+As condenser_pressure_kPa rises across the sweep, turbine_exit_quality increases monotonically (0.7951 -> 0.8736).
+As turbine_efficiency rises across the sweep, thermal_efficiency increases monotonically (0.238 -> 0.3405).
+As turbine_efficiency rises across the sweep, w_net_kJ_per_kg increases monotonically (710.2 -> 1016).
+As turbine_efficiency rises across the sweep, turbine_exit_quality decreases monotonically (0.9586 -> 0.8296).

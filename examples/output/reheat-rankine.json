@@ -1,0 +1,98 @@
+{
+  "cycle": "reheat-rankine",
+  "inputs": {
+    "boiler_pressure_MPa": 15.0,
+    "superheat_temp_C": 600.0,
+    "reheat_pressure_MPa": 4.0,
+    "reheat_temp_C": 600.0,
+    "condenser_pressure_kPa": 10.0,
+    "turbine_efficiency": 1.0,
+    "pump_efficiency": 1.0,
+    "power_target_MW": 100.0
+  },
+  "states": {
+    "1": {
+      "label": "1-condenser-exit",
+      "P_MPa": 0.01,
+      "T_K": 318.9575482070235,
+      "T_C": 45.8075482070235,
+      "h_kJ_per_kg": 191.81229519356373,
+      "s_kJ_per_kgK": 0.6492180830236369,
+      "v_m3_per_kg": 0.0010102605727006792,
+      "x_quality": 0.0,
+      "phase": "saturated liquid"
+    },
+    "2": {
+      "label": "2-pump-exit",
+      "P_MPa": 15.0,
+      "T_K": 319.4555022633284,
+      "T_C": 46.305502263328435,
+      "h_kJ_per_kg": 206.90847475724723,
+      "s_kJ_per_kgK": 0.6492180830236376,
+      "v_m3_per_kg": 0.0010039536541979772,
+      "x_quality": null,
+      "phase": "compressed liquid"
+    },
+    "3": {
+      "label": "3-boiler-exit",
+      "P_MPa": 15.0,
+      "T_K": 873.15,
+      "T_C": 600.0,
+      "h_kJ_per_kg": 3583.3076060480553,
+      "s_kJ_per_kgK": 6.679732769800012,
+      "v_m3_per_kg": 0.024920716841127465,
+      "x_quality": null,
+      "phase": "superheated vapor"
+    },
+    "4": {
+      "label": "4-hp-turbine-exit",
+      "P_MPa": 4.0,
+      "T_K": 647.8663769711175,
+      "T_C": 374.7163769711175,
+      "h_kJ_per_kg": 3153.9755831295593,
+      "s_kJ_per_kgK": 6.679732769800011,
+      "v_m3_per_kg": 0.06996984292833806,
+      "x_quality": null,
+      "phase": "superheated vapor"
+    },
+    "5": {
+      "label": "5-reheater-exit",
+      "P_MPa": 4.0,
+      "T_K": 873.15,
+      "T_C": 600.0,
+      "h_kJ_per_kg": 3674.847923629506,
+      "s_kJ_per_kgK": 7.370439905047392,
+      "v_m3_per_kg": 0.09885744461957571,
+      "x_quality": null,
+      "phase": "superheated vapor"
+    },
+    "6": {
+      "label": "6-lp-turbine-exit",
+      "P_MPa": 0.01,
+      "T_K": 318.9575482070235,
+      "T_C": 45.8075482070235,
+      "h_kJ_per_kg": 2335.5937065593857,
+      "s_kJ_per_kgK": 7.370439905047392,
+      "v_m3_per_kg": 13.14788463462501,
+      "x_quality": 0.8962017211935521,
+      "phase": "liquid-vapor mixture"
+    }
+  },
+  "metrics": {
+    "w_turbine_kJ_per_kg": 1768.5862399886164,
+    "w_pump_kJ_per_kg": 15.096179563683506,
+    "w_net_kJ_per_kg": 1753.4900604249328,
+    "q_in_kJ_per_kg": 3897.2714717907547,
+    "q_out_kJ_per_kg": 2143.781411365822,
+    "thermal_efficiency": 0.44992761554257926,
+    "back_work_ratio": 0.008535732791735773,
+    "steam_rate_kg_per_kWh": 2.0530484211171363,
+    "carnot_efficiency": 0.6347047492332091,
+    "energy_balance_residual_kJ_per_kg": 0.0,
+    "power_target_MW": 100.0,
+    "mass_flow_kg_per_s": 57.02912280880934,
+    "turbine_exit_quality": 0.8962017211935521,
+    "hp_exit_quality": NaN
+  },
+  "notes": []
+}

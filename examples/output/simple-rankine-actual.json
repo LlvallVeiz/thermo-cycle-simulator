@@ -1,0 +1,73 @@
+{
+  "cycle": "simple-rankine-actual",
+  "inputs": {
+    "boiler_pressure_MPa": 4.0,
+    "superheat_temp_C": 400.0,
+    "condenser_pressure_kPa": 15.0,
+    "turbine_efficiency": 0.85,
+    "pump_efficiency": 0.85,
+    "power_target_MW": 100.0
+  },
+  "states": {
+    "1": {
+      "label": "1-condenser-exit",
+      "P_MPa": 0.015,
+      "T_K": 327.120266921189,
+      "T_C": 53.97026692118902,
+      "h_kJ_per_kg": 225.93512135565643,
+      "s_kJ_per_kgK": 0.754838649089156,
+      "v_m3_per_kg": 0.001014029618978853,
+      "x_quality": 0.0,
+      "phase": "saturated liquid"
+    },
+    "2": {
+      "label": "2-pump-exit",
+      "P_MPa": 4.0,
+      "T_K": 327.4442033407704,
+      "T_C": 54.29420334077042,
+      "h_kJ_per_kg": 230.68514476441868,
+      "s_kJ_per_kgK": 0.7570151707088199,
+      "v_m3_per_kg": 0.0010124164121467238,
+      "x_quality": null,
+      "phase": "compressed liquid"
+    },
+    "3": {
+      "label": "3-boiler-exit",
+      "P_MPa": 4.0,
+      "T_K": 673.15,
+      "T_C": 400.0,
+      "h_kJ_per_kg": 3214.3735088712324,
+      "s_kJ_per_kgK": 6.771191993865394,
+      "v_m3_per_kg": 0.07343180399652734,
+      "x_quality": null,
+      "phase": "superheated vapor"
+    },
+    "4": {
+      "label": "4-turbine-exit",
+      "P_MPa": 0.015,
+      "T_K": 327.120266921189,
+      "T_C": 53.97026692118902,
+      "h_kJ_per_kg": 2347.0611752015193,
+      "s_kJ_per_kgK": 7.23907841626968,
+      "v_m3_per_kg": 8.959281155729958,
+      "x_quality": 0.894096747298252,
+      "phase": "liquid-vapor mixture"
+    }
+  },
+  "metrics": {
+    "w_turbine_kJ_per_kg": 867.3123336697131,
+    "w_pump_kJ_per_kg": 4.750023408762246,
+    "w_net_kJ_per_kg": 862.5623102609509,
+    "q_in_kJ_per_kg": 2983.688364106814,
+    "q_out_kJ_per_kg": 2121.1260538458628,
+    "thermal_efficiency": 0.2890926279826695,
+    "back_work_ratio": 0.005476716085270308,
+    "steam_rate_kg_per_kWh": 4.173611526001979,
+    "carnot_efficiency": 0.5140455070620382,
+    "energy_balance_residual_kJ_per_kg": 4.547473508864641e-13,
+    "power_target_MW": 100.0,
+    "mass_flow_kg_per_s": 115.93365350005499,
+    "turbine_exit_quality": 0.894096747298252
+  },
+  "notes": []
+}

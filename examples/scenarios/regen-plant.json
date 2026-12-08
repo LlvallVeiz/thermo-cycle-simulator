@@ -1,0 +1,10 @@
+{
+  "cycle": "regen",
+  "params": {
+    "boiler_pressure_MPa": 4.0,
+    "superheat_temp_C": 400.0,
+    "condenser_pressure_kPa": 15.0,
+    "fwh_pressure_MPa": 0.5,
+    "power_target_MW": 100.0
+  }
+}

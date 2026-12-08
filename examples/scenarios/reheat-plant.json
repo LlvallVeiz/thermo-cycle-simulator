@@ -1,0 +1,10 @@
+{
+  "cycle": "reheat",
+  "params": {
+    "boiler_pressure_MPa": 15.0,
+    "superheat_temp_C": 600.0,
+    "reheat_pressure_MPa": 4.0,
+    "condenser_pressure_kPa": 10.0,
+    "power_target_MW": 100.0
+  }
+}

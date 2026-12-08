@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thermo-cycle-simulator"
+version = "1.0.0"
+description = "Rankine cycle simulator with IAPWS-IF97 steam properties"
+requires-python = ">=3.10"
+dependencies = ["iapws>=1.5", "numpy", "matplotlib"]
+
+[project.scripts]
+thermo-cycle = "thermo_cycle.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
